@@ -1,0 +1,4 @@
+Welcome to the ICP3 wiki!
+In ICP3 we created a weather station. The weather station has 5 sensors mainly Temperature Sensor, Barometer, Light Sensor, Dust sensor, UV light sensor. The temperature sensor is used for finding the temperature of the atmosphere, Barometer is used to calculate pressure an altitude, Light sensor is used to calculate exposure to light, UV light sensor is used calculate Ultra-Violet Radition present in the atmosphere. This all components constitutes of a weather station. The methodology of ICP3 is interfacing Light, Barometer, Temperature, Dust and UV sensors to Arduino board. Then connecting LCD display to the Arduino board to display results from sensor. Then connecting the wi-fi module to send the data of all the sensors to ThingSpeak server. In thingSpeak server displaying all the sensor results(Temperature, Dust, Light, Altitude, Pressure, UV) in the form of Graphs.
+
+Thank You.
